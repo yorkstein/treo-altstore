@@ -1,0 +1,36 @@
+{
+  "name": "Treo",
+  "identifier": "app.treo.source",
+  "subtitle": "Builds of the Treo iPhone app from main.",
+  "iconURL": "https://raw.githubusercontent.com/yorkstein/treo-altstore/main/icon.png",
+  "tintColor": "#3B82F6",
+  "apps": [
+    {
+      "name": "Treo",
+      "bundleIdentifier": "app.treo.ios",
+      "developerName": "Treo",
+      "subtitle": "Expenses and portfolio",
+      "localizedDescription": "Treo tracks expenses, recurring payments, savings and a crypto portfolio. Builds are published here automatically from main.",
+      "iconURL": "https://raw.githubusercontent.com/yorkstein/treo-altstore/main/icon.png",
+      "tintColor": "#3B82F6",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-09T15:15:12Z",
+          "localizedDescription": "First AltStore build",
+          "downloadURL": "https://github.com/yorkstein/treo-altstore/releases/download/build-1/Treo.ipa",
+          "size": 4887273,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
