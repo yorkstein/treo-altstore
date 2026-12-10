@@ -18,6 +18,15 @@
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "2",
+          "date": "2026-12-09T16:27:08Z",
+          "localizedDescription": "Merge pull request #20 from yorkstein/ci/altstore-classic",
+          "downloadURL": "https://github.com/yorkstein/treo-altstore/releases/download/build-2/Treo.ipa",
+          "size": 4887274,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0",
           "buildVersion": "1",
           "date": "2026-12-09T15:15:12Z",
           "localizedDescription": "First AltStore build",
